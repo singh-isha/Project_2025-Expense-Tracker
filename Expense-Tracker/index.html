@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense-Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+     <h1>Expense-Tracker</h1>
+ <form id="ExpenseForm">
+<input type="text" name="" id="ExpenseName" placeholder="Enter where you spent : " required>
+<input type="number" name="" id="ExpenseAmount" placeholder="Enter Amount Spent : " required>
+<input type="date" name="" id="ExpenseDate" placeholder="Enter Date : " required>
+<button type="submit">Add Expense</button>
+ </form>
+ <Table>
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Amount</th>
+            <th>Date</th>
+            <th>Action</th>
+        </tr>
+    </thead>
+    <tbody id="ExpenseList">
+
+    </tbody>
+ </Table>
+</body>
+<script src="index.js"></script>
+</html>

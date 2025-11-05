@@ -1,0 +1,220 @@
+/* body {
+  font-family: arial, sans-serif;
+  max-width: 80%;
+  margin: 150px auto;
+  background-color:cornflowerblue;
+}
+form {
+  margin-bottom: 20px;
+  height: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+}
+
+input {
+  width: 300px;
+  height: 100%;
+  border: 2px solid #0d221b;
+  border-radius: 5px;
+  padding: 0 10px;
+  font-size: 1rem;
+}
+button {
+  width: 200px;
+  height: 100%;
+  padding: 10px;
+  border: 2px solid #112a21;
+  background-color: transparent;
+  font-size: 1rem;
+  border-radius: 5px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 44px;
+}
+
+th,
+td {
+  border: 1px solid #180d0d;
+  text-align: centre;
+  padding: 8px;
+}
+
+
+th {
+  background-color: #f4f4f4;
+}
+.delete-btn {
+  background-color: #ff4d4d;
+  cursor: pointer;
+} */
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 50px 20px;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      min-height: 100vh;
+    }
+
+    .container {
+      background: white;
+      border-radius: 15px;
+      padding: 40px;
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    }
+
+    h1 {
+      text-align: center;
+      color: #333;
+      margin-bottom: 30px;
+      font-size: 2rem;
+    }
+
+    form {
+      margin-bottom: 30px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .input-group {
+      display: flex;
+      gap: 15px;
+      align-items: center;
+    }
+
+    input {
+      flex: 1;
+      height: 600px;
+      border: 2px solid #e0e0e0;
+      border-radius: 8px;
+      padding: 0 30px;
+      font-size: 1.5rem;
+      transition: all 0.3s ease;
+    }
+
+    input:focus {
+      outline: none;
+      border-color: #667eea;
+      box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+    }
+
+    .button-container {
+      display: flex;
+      justify-content: center;
+      margin-top: 10px;
+    }
+
+    button {
+      width: 200px;
+      height: 50px;
+      padding: 10px 30px;
+      border: none;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: white;
+      font-size: 1rem;
+      font-weight: 600;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+    }
+
+    button:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(102, 126, 234, 0.6);
+    }
+
+    button:active {
+      transform: translateY(0);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 30px;
+      overflow: hidden;
+      border-radius: 8px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    th,
+    td {
+      border: 1px solid #e0e0e0;
+      text-align: center;
+      padding: 15px 8px;
+    }
+
+    th {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: white;
+      font-weight: 600;
+      text-transform: uppercase;
+      font-size: 0.9rem;
+      letter-spacing: 0.5px;
+    }
+
+    tr:nth-child(even) {
+      background-color: #f8f9fa;
+    }
+
+    tr:hover {
+      background-color: #f0f0f0;
+      transition: background-color 0.3s ease;
+    }
+
+    .delete-btn {
+      background: linear-gradient(135deg, #e22020 0%, #ee5a6f 100%);
+      color: white;
+      border: none;
+      padding: 8px 20px;
+      border-radius: 5px;
+      cursor: pointer;
+      font-weight: 600;
+      transition: all 0.3s ease;
+      box-shadow: 0 2px 8px rgba(255, 107, 107, 0.3);
+    }
+
+    .delete-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 4px 12px rgba(220, 16, 16, 0.5);
+    }
+
+    .delete-btn:active {
+      transform: translateY(0);
+    }
+
+    @media (max-width: 768px) {
+      .container {
+        padding: 25px;
+      }
+
+      .input-group {
+        flex-direction: column;
+      }
+
+      input, button {
+        width: 100%;
+      }
+
+      th, td {
+        padding: 10px 5px;
+        font-size: 0.9rem;
+      }
+    }

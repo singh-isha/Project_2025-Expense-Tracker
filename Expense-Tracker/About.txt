@@ -1,0 +1,30 @@
+This is a beginner level javascript project, which is implemented with basic javascript functions and handlers.
+
+What is an Expense Tracker?
+An Expense Tracker is a simple tool that helps individuals or businesses record, monitor, and manage their spending. It provides a clear picture of where money is going, helps identify unnecessary expenses, and supports better budgeting and financial decision-making.
+
+Key Features
+- Add expenses: Record details such as name, amount, date, category, and optional notes.
+- View list: See all recorded expenses in a chronological or categorized list.
+- Edit & delete: Update or remove incorrect entries.
+- Categorization: Group expenses by categories (e.g., Food, Transport, Rent, Utilities) to analyze spending patterns.
+- Summary & totals: View total expenses and filtered totals by date range or category.
+- Persistent storage: Save data locally (e.g., in browser localStorage or a file) so records persist between sessions.
+- Export/Import: Export expense data as CSV or JSON and import when needed.
+
+How It Works (Simple Flow)
+1. Enter expense details into a form (name, amount, date, category).
+2. Save the entry to the tracker’s data store (an array, database, or local storage).
+3. Render the list of expenses on the screen and update totals.
+4. Allow users to edit or delete entries and update storage accordingly.
+5. Provide filters and sorting to help users analyze their spending.
+
+
+Sample Expense Entries
+- Groceries, 1200, 2025-11-01, Food
+- Train Ticket, 85, 2025-11-03, Transport
+- Electricity Bill, 950, 2025-10-28, Utilities
+
+- Use localStorage.setItem('expenses', JSON.stringify(expenses)) to persist data in browser.
+- Parse back with JSON.parse(localStorage.getItem('expenses')) || [] to retrieve.
+- Render using DOM manipulation or a framework (React/Vue) for a smoother UX.
